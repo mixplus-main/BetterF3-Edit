@@ -3,7 +3,7 @@ package me.cominixo.betterf3.mixin;
 import java.util.Collections;
 import java.util.List;
 import me.cominixo.betterf3.config.GeneralOptions;
-import me.cominixo.betterf3.utils.DebugRenderer;
+import me.cominixo.betterf3.fabric.utils.DebugRenderer;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.gui.GuiGraphics;

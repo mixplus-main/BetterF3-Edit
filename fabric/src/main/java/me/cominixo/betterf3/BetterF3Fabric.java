@@ -1,6 +1,7 @@
 package me.cominixo.betterf3;
 
 import me.cominixo.betterf3.config.ModConfigFile;
+import me.cominixo.betterf3.fabric.utils.Utils;
 import me.cominixo.betterf3.modules.BaseModule;
 import me.cominixo.betterf3.modules.ChunksModule;
 import me.cominixo.betterf3.modules.CoordsModule;
@@ -18,7 +19,6 @@ import me.cominixo.betterf3.modules.SoundModule;
 import me.cominixo.betterf3.modules.SystemModule;
 import me.cominixo.betterf3.modules.TargetModule;
 import me.cominixo.betterf3.utils.PositionEnum;
-import me.cominixo.betterf3.utils.Utils;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.Environment;
@@ -36,6 +36,11 @@ public class BetterF3Fabric implements ClientModInitializer {
    * The Log4J logger.
    */
   public final Logger logger = LogManager.getLogger("betterf3");
+
+  /**
+   * The value of Fix Entity Count
+   */
+  public static int entityCount;
 
   @Override
   public void onInitializeClient() {

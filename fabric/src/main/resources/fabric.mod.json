@@ -33,5 +33,5 @@
     "modmenu": ">=17.0.0"
   },
   "accessWidener" : "betterf3.accesswidener",
-  "mixins": ["betterf3.mixins.json", "betterf3.fabric.mixins.json"]
+  "mixins": ["betterf3.fabric.mixins.json"]
 }

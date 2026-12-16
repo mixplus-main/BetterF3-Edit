@@ -4,6 +4,18 @@
   "compatibilityLevel": "JAVA_21",
   "minVersion": "0.8",
   "client": [
-    "FabricDebugMixin"
+    "FabricDebugMixin",
+    "DebugMixin",
+    "DebugScreenEntryListMixin",
+    "KeyboardMixin",
+
+    "LevelRenderStateMixin",
+
+    "autof3.DebugOptionMixin",
+    "bossbar.BossbarMixin",
+    "chunk.ChunkBuilderMixin",
+    "chunk.ClientChunkManagerMixin",
+    "chunk.ClientChunkMapMixin",
+    "scoreboard.ScoreboardMixin"
   ]
 }
