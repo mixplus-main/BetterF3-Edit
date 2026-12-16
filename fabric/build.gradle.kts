@@ -3,7 +3,7 @@ import org.gradle.api.publish.maven.MavenPublication
 import org.gradle.api.plugins.quality.Checkstyle
 
 plugins {
-    id("fabric-loom") version "1.19-SNAPSHOT"
+    id("fabric-loom") version "1.17-SNAPSHOT"
     id("com.gradleup.shadow") version "9.6.1"
 }
 
@@ -12,7 +12,7 @@ val shadowCommon by configurations.creating
 
 loom {
     accessWidenerPath.set(
-        project(":common").layout.projectDirectory.file(
+        layout.projectDirectory.file(
             "src/main/resources/betterf3.accesswidener"
         )
     )
@@ -62,6 +62,7 @@ dependencies {
 
     // Common module
     implementation(project(":common"))
+    include(project(":common"))
 
     compileOnly("com.google.errorprone:error_prone_annotations:2.41.0")
 }

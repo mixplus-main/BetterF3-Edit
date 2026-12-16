@@ -10,6 +10,18 @@ subprojects {
     tasks.withType<JavaCompile>().configureEach {
         options.compilerArgs.add("-Xlint:-this-escape")
     }
+
+    plugins.withId("java") {
+        extensions.configure<JavaPluginExtension> {
+            toolchain {
+                languageVersion.set(JavaLanguageVersion.of(21))
+            }
+        }
+
+        tasks.withType<JavaCompile>().configureEach {
+            options.release.set(21)
+        }
+    }
 }
 
 allprojects {
@@ -28,8 +40,8 @@ allprojects {
         mitLicense()
         checkstyle("11.1.0")
         javaVersions {
-            target(25) // 1.20.1 now uses Java 25
-            testWith(25)
+            target(21) // 1.20.1 now uses Java 21
+            testWith(21)
         }
     }
 
